@@ -1,0 +1,32 @@
+source_dataset,source_subset,source_video_id,upstream_archive,archive_member,native_fps,frame_naming,extract_recipe
+egoper,,coffee_u1_a1_normal_001,Coffee/coffee_videos.zip,trim_videos/coffee_u1_a1_normal_001.mp4,14.954631,"6-digit, 0-indexed, 10 fps",ffmpeg -i <member> -vf fps=10 -start_number 0 %06d.png
+egoper,,coffee_u1_a2_normal_010,Coffee/coffee_videos.zip,trim_videos/coffee_u1_a2_normal_010.mp4,14.916667,"6-digit, 0-indexed, 10 fps",ffmpeg -i <member> -vf fps=10 -start_number 0 %06d.png
+egoper,,coffee_u1_a4_normal_029,Coffee/coffee_videos.zip,trim_videos/coffee_u1_a4_normal_029.mp4,15.0,"6-digit, 0-indexed, 10 fps",ffmpeg -i <member> -vf fps=10 -start_number 0 %06d.png
+egoper,,coffee_u1_a6_normal_027,Coffee/coffee_videos.zip,trim_videos/coffee_u1_a6_normal_027.mp4,15.0,"6-digit, 0-indexed, 10 fps",ffmpeg -i <member> -vf fps=10 -start_number 0 %06d.png
+egoper,,oatmeal_u1_a1_normal_002,Oatmeal/oatmeal_videos.zip,trim_videos/oatmeal_u1_a1_normal_002.mp4,15.0,"6-digit, 0-indexed, 10 fps",ffmpeg -i <member> -vf fps=10 -start_number 0 %06d.png
+egoper,,oatmeal_u1_a3_normal_021,Oatmeal/oatmeal_videos.zip,trim_videos/oatmeal_u1_a3_normal_021.mp4,15.0,"6-digit, 0-indexed, 10 fps",ffmpeg -i <member> -vf fps=10 -start_number 0 %06d.png
+egoper,,oatmeal_u2_aq_normal_002,Oatmeal/oatmeal_videos.zip,trim_videos/oatmeal_u2_aq_normal_002.mp4,15.0,"6-digit, 0-indexed, 10 fps",ffmpeg -i <member> -vf fps=10 -start_number 0 %06d.png
+egoper,,pinwheels_u1_a1_normal_016,Pinwheels/pinwheels_videos.zip,trim_videos/pinwheels_u1_a1_normal_016.mp4,14.766202,"6-digit, 0-indexed, 10 fps",ffmpeg -i <member> -vf fps=10 -start_number 0 %06d.png
+egoper,,pinwheels_u1_a2_normal_002,Pinwheels/pinwheels_videos.zip,trim_videos/pinwheels_u1_a2_normal_002.mp4,14.833333,"6-digit, 0-indexed, 10 fps",ffmpeg -i <member> -vf fps=10 -start_number 0 %06d.png
+egoper,,pinwheels_u1_a5_normal_026,Pinwheels/pinwheels_videos.zip,trim_videos/pinwheels_u1_a5_normal_026.mp4,14.916667,"6-digit, 0-indexed, 10 fps",ffmpeg -i <member> -vf fps=10 -start_number 0 %06d.png
+egoper,,quesadilla_u1_a2_normal_002,Quesadilla/quesadilla_videos.zip,trim_videos/quesadilla_u1_a2_normal_002.mp4,15.0,"6-digit, 0-indexed, 10 fps",ffmpeg -i <member> -vf fps=10 -start_number 0 %06d.png
+egoper,,quesadilla_u1_a3_normal_003,Quesadilla/quesadilla_videos.zip,trim_videos/quesadilla_u1_a3_normal_003.mp4,15.0,"6-digit, 0-indexed, 10 fps",ffmpeg -i <member> -vf fps=10 -start_number 0 %06d.png
+egoper,,quesadilla_u1_a5_normal_010,Quesadilla/quesadilla_videos.zip,trim_videos/quesadilla_u1_a5_normal_010.mp4,15.0,"6-digit, 0-indexed, 10 fps",ffmpeg -i <member> -vf fps=10 -start_number 0 %06d.png
+egoper,,tea_u1_a1_normal_005,Tea/tea_videos.zip,trim_videos/tea_u1_a1_normal_005.mp4,15.0,"6-digit, 0-indexed, 10 fps",ffmpeg -i <member> -vf fps=10 -start_number 0 %06d.png
+egoper,,tea_u1_a2_normal_015,Tea/tea_videos.zip,trim_videos/tea_u1_a2_normal_015.mp4,15.0,"6-digit, 0-indexed, 10 fps",ffmpeg -i <member> -vf fps=10 -start_number 0 %06d.png
+egoper,,tea_u2_ak_normal_001,Tea/tea_videos.zip,trim_videos/tea_u2_ak_normal_001.mp4,15.0,"6-digit, 0-indexed, 10 fps",ffmpeg -i <member> -vf fps=10 -start_number 0 %06d.png
+egoprocel,epic_tents,01.tent.090617.gopro,01.tent.090617.gopro.MP4,01.tent.090617.gopro.MP4,59.94006,"6-digit, 0-indexed, 10 fps",ffmpeg -i <member> -vf fps=10 -start_number 0 %06d.png
+egoprocel,epic_tents,02.tent.120617.gopro,02.tent.120617.gopro.MP4,02.tent.120617.gopro.MP4,59.94006,"6-digit, 0-indexed, 10 fps",ffmpeg -i <member> -vf fps=10 -start_number 0 %06d.png
+egoprocel,epic_tents,07.tent.160617.gopro,07.tent.160617.gopro.MP4,07.tent.160617.gopro.MP4,59.94006,"6-digit, 0-indexed, 10 fps",ffmpeg -i <member> -vf fps=10 -start_number 0 %06d.png
+egoprocel,pc_assembly,Head_5,Head_5-004.mp4,Head_5-004.mp4,11.988012,"6-digit, 0-indexed, 10 fps",ffmpeg -i <member> -vf fps=10 -start_number 0 %06d.png
+egoprocel,pc_assembly,Head_7,Head_7-013.mp4,Head_7-013.mp4,23.975573,"6-digit, 0-indexed, 10 fps",ffmpeg -i <member> -vf fps=10 -start_number 0 %06d.png
+egoprocel,pc_assembly,Head_9,Head_9-008.mp4,Head_9-008.mp4,23.975591,"6-digit, 0-indexed, 10 fps",ffmpeg -i <member> -vf fps=10 -start_number 0 %06d.png
+gtea,,S1_Cheese_C1,gtea_png.zip,png/S1_Cheese_C1/,15.0,"10-digit, 1-indexed, native 15 fps",copy png/<video>/<frame> from gtea_png.zip (no re-extraction)
+gtea,,S1_Hotdog_C1,gtea_png.zip,png/S1_Hotdog_C1/,15.0,"10-digit, 1-indexed, native 15 fps",copy png/<video>/<frame> from gtea_png.zip (no re-extraction)
+gtea,,S1_Peanut_C1,gtea_png.zip,png/S1_Peanut_C1/,15.0,"10-digit, 1-indexed, native 15 fps",copy png/<video>/<frame> from gtea_png.zip (no re-extraction)
+gtea,,S2_Cheese_C1,gtea_png.zip,png/S2_Cheese_C1/,15.0,"10-digit, 1-indexed, native 15 fps",copy png/<video>/<frame> from gtea_png.zip (no re-extraction)
+gtea,,S2_Hotdog_C1,gtea_png.zip,png/S2_Hotdog_C1/,15.0,"10-digit, 1-indexed, native 15 fps",copy png/<video>/<frame> from gtea_png.zip (no re-extraction)
+gtea,,S2_Peanut_C1,gtea_png.zip,png/S2_Peanut_C1/,15.0,"10-digit, 1-indexed, native 15 fps",copy png/<video>/<frame> from gtea_png.zip (no re-extraction)
+gtea,,S3_Cheese_C1,gtea_png.zip,png/S3_Cheese_C1/,15.0,"10-digit, 1-indexed, native 15 fps",copy png/<video>/<frame> from gtea_png.zip (no re-extraction)
+gtea,,S3_Hotdog_C1,gtea_png.zip,png/S3_Hotdog_C1/,15.0,"10-digit, 1-indexed, native 15 fps",copy png/<video>/<frame> from gtea_png.zip (no re-extraction)
+gtea,,S3_Peanut_C1,gtea_png.zip,png/S3_Peanut_C1/,15.0,"10-digit, 1-indexed, native 15 fps",copy png/<video>/<frame> from gtea_png.zip (no re-extraction)
